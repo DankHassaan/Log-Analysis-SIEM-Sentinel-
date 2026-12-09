@@ -74,11 +74,11 @@ FailedLogons
 | **Status** | Closed — True Positive (Authorized Simulation) |
 | **Affected Asset** | `vm-win-victim01` (Windows Server 2022) |
 | **Compromised Account** | `socadmin` |
-| **Source IP Address** | `[Insert Your Public IP]` |
+| **Source IP Address** | `20.92.249.7` |
 | **MITRE ATT&CK Mapping** | TA0006 Credential Access (`T1110`), TA0001 Initial Access (`T1078`) |
 
 ### Executive Summary
-On `[Insert Date]`, Microsoft Sentinel triggered a High-severity alert indicating a successful RDP logon to `vm-win-victim01` immediately following a burst of failed authentication attempts. Investigation confirmed a brute-force password guessing sequence followed by interactive access and local reconnaissance commands.
+On `10-Dec-2026`, Microsoft Sentinel triggered a High-severity alert indicating a successful RDP logon to `vm-win-victim01` immediately following a burst of failed authentication attempts. Investigation confirmed a brute-force password guessing sequence followed by interactive access and local reconnaissance commands.
 
 ### Investigation Timeline (UTC)
 * **`[HH:MM:SS]`** — Initial failed RDP logon (`Event ID 4625`) detected against `vm-win-victim01`.
